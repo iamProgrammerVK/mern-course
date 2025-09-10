@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "title": "HTML Basics",
+    "thumbnail": "/images/html.png",
+    "description": "Learn how to structure web pages using HTML markup.",
+    "links": [
+      { "name": "HTML Tutorial for Beginners (Video)", "url": "https://www.youtube.com/watch?v=FQdaUv95mR8" },
+      { "name": "HTML Tutorial (W3Schools)", "url": "https://www.w3schools.com/html/" },
+      { "name": "HTML Video Course (freeCodeCamp)", "url": "https://www.youtube.com/watch?v=25xuzqmfjhE" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "CSS Basics",
+    "thumbnail": "/images/css.png",
+    "description": "Learn how to style HTML pages with CSS.",
+    "links": [
+      { "name": "CSS Introduction (Video)", "url": "https://www.youtube.com/watch?v=0W6qz0-aDaM" },
+      { "name": "CSS Tutorial (W3Schools)", "url": "https://www.w3schools.com/css/" },
+      { "name": "Learn CSS in 1 hour (Video)", "url": "https://www.youtube.com/watch?v=wRNinF7YQqQ" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Basics",
+    "thumbnail": "/images/js.png",
+    "description": "Learn core JavaScript to add interactivity and logic to web pages.",
+    "links": [
+      { "name": "JavaScript Course for Beginners (Video)", "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk" },
+      { "name": "JavaScript Full Course (Video)", "url": "https://www.youtube.com/watch?v=lfmg-EJ8gm4" },
+      { "name": "JavaScript Tutorial (MDN)", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Version Control with Git",
+    "thumbnail": "/images/git.png",
+    "description": "Learn Git for source code management and collaboration.",
+    "links": [
+      { "name": "Git & GitHub Crash Course (Video)", "url": "https://www.youtube.com/watch?v=RGOj5yH7evk" },
+      { "name": "Git Handbook (Website)", "url": "https://guides.github.com/introduction/git-handbook/" }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "React.js Fundamentals",
+    "thumbnail": "/images/react.png",
+    "description": "Understand React and how to build UI components.",
+    "links": [
+      { "name": "React Tutorial for Beginners (Video)", "url": "https://www.youtube.com/watch?v=Ke90Tje7VS0" },
+      { "name": "React Documentation (Website)", "url": "https://react.dev/" }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Node.js Fundamentals",
+    "thumbnail": "/images/nodejs.png",
+    "description": "Learn backend JavaScript development with Node.js.",
+    "links": [
+      { "name": "Node.js Tutorial for Beginners (Video)", "url": "https://www.youtube.com/watch?v=TlB_eWDSMt4" },
+      { "name": "Node.js Official Documentation", "url": "https://nodejs.dev/en/learn/" }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Express.js Fundamentals",
+    "thumbnail": "/images/express.png",
+    "description": "Learn how to build web servers and REST APIs using Express.",
+    "links": [
+      { "name": "Express.js Full Course (Video)", "url": "https://www.youtube.com/watch?v=pKd0Rpw7O48" },
+      { "name": "Express Documentation (Website)", "url": "https://expressjs.com/" }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "MongoDB Basics",
+    "thumbnail": "/images/mongodb.png",
+    "description": "Learn MongoDB, a NoSQL database for storing and querying data.",
+    "links": [
+      { "name": "MongoDB Tutorial for Beginners (Video)", "url": "https://www.youtube.com/watch?v=-56x56UppqQ" },
+      { "name": "MongoDB Documentation (Website)", "url": "https://www.mongodb.com/docs/" }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Mongoose ODM",
+    "thumbnail": "/images/mongoose.png",
+    "description": "Use Mongoose to interact with MongoDB in Node.js applications.",
+    "links": [
+      { "name": "Mongoose Crash Course (Video)", "url": "https://www.youtube.com/watch?v=WDrU305J1yw" },
+      { "name": "Mongoose Documentation", "url": "https://mongoosejs.com/docs/" }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Connecting the MERN Stack",
+    "thumbnail": "/images/mern.png",
+    "description": "Integrate all components to build full-stack apps.",
+    "links": [
+      { "name": "MERN Tutorial (Video)", "url": "https://www.youtube.com/watch?v=7CqJlxBYj-M" },
+      { "name": "MERN Stack Guide (Website)", "url": "https://www.mongodb.com/mern-stack" }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Authentication & Authorization",
+    "thumbnail": "/images/auth.png",
+    "description": "Learn to add secure login and control access with JWT.",
+    "links": [
+      { "name": "JWT Authentication Tutorial (Video)", "url": "https://www.youtube.com/watch?v=mbsmsi7l3r4" },
+      { "name": "JWT Introduction (Website)", "url": "https://jwt.io/introduction" }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Deployment & Hosting",
+    "thumbnail": "/images/deploy.png",
+    "description": "Deploy your MERN applications.",
+    "links": [
+      { "name": "Deploy MERN on Heroku (Video)", "url": "https://www.youtube.com/watch?v=-0Xdx-B6pXQ" },
+      { "name": "Render Hosting", "url": "https://render.com/" },
+      { "name": "Vercel", "url": "https://vercel.com/" },
+      { "name": "Netlify", "url": "https://www.netlify.com/" }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Practice Projects",
+    "thumbnail": "/images/projects.png",
+    "description": "Build practical projects to solidify your MERN skills.",
+    "links": [
+      { "name": "Todo App (Video)", "url": "https://www.youtube.com/watch?v=MERN_TODO_APP_LINK" },
+      { "name": "Blog Project (Video)", "url": "https://www.youtube.com/watch?v=MERN_BLOG_APP_LINK" },
+      { "name": "E-commerce Project (GitHub)", "url": "https://github.com/AmanKumarSinhaGitHub/MERN" }
+    ]
+  }
+]
